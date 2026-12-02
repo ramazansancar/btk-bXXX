@@ -394,7 +394,7 @@
 | B387 | TELKOTÜRK İLETİŞİM HİZMETLERİ ANONİM ŞİRKETİ | Kullanılıyor |
 | B388 |  | Boş |
 | B389 | TURKEYSMS BİLİŞİM VE İLETİŞİM HİZMETLERİ TİCARET LİMİTED ŞİRKETİ | Kullanılıyor |
-| B390 | CCELL İLETİŞİM HİZMETLERİ TİCARET LİMİTED ŞİRKETİ | Kullanılıyor |
+| B390 | CCELL İLETİŞİM HİZMETLERİ TİCARET LİMİTED ŞİRKETİ | Korunuyor |
 | B391 | SELAM MOBİL TELEKOM ANONİM ŞİRKETİ | Korunuyor |
 | B392 |  | Boş |
 | B393 |  | Boş |
