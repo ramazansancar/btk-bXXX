@@ -1,6 +1,6 @@
 # Numara Taşınabilirliği Yönlendirme Kodları
 
-## Kayıt Sayısı: 109/998
+## Kayıt Sayısı: 110/998
 
 ### Kaynak: <https://www.btk.gov.tr/numara-tasinabilirligi-yonlendirme-kodlari> | <https://www.btk.gov.tr/s3/web-btk-site/uploads/ntsfiles/BXXX.pdf>
 
@@ -398,7 +398,7 @@
 | B391 | SELAM MOBİL TELEKOM ANONİM ŞİRKETİ | Korunuyor |
 | B392 |  | Boş |
 | B393 |  | Boş |
-| B394 |  | Boş |
+| B394 | AHSU TELEKOMÜNİKASYON SANAYİ VE TİCARET LİMİTED ŞİRKETİ | Kullanılıyor |
 | B395 | PRATİK TELEKOMÜNİKASYON BİLİŞİM TİCARET SANAYİ LİMİTED ŞİRKETİ | Kullanılıyor |
 | B396 | ORBİT TELEKOMÜNİKASYON İLETİŞİM SANAYİ VE TİCARET LİMİTED | Kullanılıyor |
 | B397 | ERDE TELEKOM HABERLEŞME İLETİŞİM SANAYİ VE TİCARET LİMİTED | Kullanılıyor |
