@@ -27,7 +27,7 @@
 | B020 | TURKNET İLETİŞİM HİZMETLERİ ANONİM ŞİRKETİ | Kullanılıyor |
 | B021 | NETGSM İLETİŞİM VE BİLGİ TEKNOLOJİLERİ AŞ | Kullanılıyor |
 | B022 |  | Boş |
-| B023 | CONNECTİST HABERLEŞME VE ALTYAPI HİZMETLERİ AŞ | Kullanılıyor |
+| B023 | CONNECTİST HABERLEŞME VE ALTYAPI HİZMETLERİ AŞ | Korunuyor |
 | B024 | KAREL İLETİŞİM HİZMETLERİ ANONİM ŞİRKETİ | Kullanılıyor |
 | B025 | İKON İLETİŞİM TELEKOMİNİKASYON AŞ | Kullanılıyor |
 | B026 | 3C1B TELEKOMÜNİKASYON VE İNTERNET HİZMETLERİ SANAYİ VE TİCARET | Kullanılıyor |
